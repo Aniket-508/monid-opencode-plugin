@@ -1,0 +1,36 @@
+name: Bug report
+description: Report a problem with Monid for OpenCode.
+body:
+  - type: markdown
+    attributes:
+      value: Do not include API keys, private prompts, or workspace and run IDs. Use Hide IDs before taking screenshots.
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Describe what you saw and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the OpenCode command or Monid screen you used. Note any expected charges instead of repeating a paid run.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Versions and environment
+      placeholder: |
+        Plugin version or commit:
+        OpenCode version:
+        Monid CLI version:
+        Terminal client OS / server OS:
+        Local or remote OpenCode server:
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Redacted error output or screenshots

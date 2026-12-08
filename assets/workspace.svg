@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 852 449">
+<title>Monid workspace in OpenCode with example data</title>
+<rect width="852" height="449" fill="#10162c"/>
+<rect x="30" y="29" width="738" height="17" fill="#1a2342"/>
+<rect x="30" y="46" width="738" height="17" fill="#1a2342"/>
+<rect x="30" y="63" width="738" height="17" fill="#1a2342"/>
+<rect x="30" y="80" width="738" height="17" fill="#1a2342"/>
+<rect x="30" y="97" width="738" height="17" fill="#1a2342"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" xml:space="preserve">
+<text x="48" y="59" fill="#8c99ff">✦ MONID</text>
+<text x="48" y="76" fill="#e3e8ff">Tool workspace</text>
+<text x="48" y="93" fill="#929ec7">Find an endpoint and review its price before running.</text>
+<text x="39" y="144" fill="#e3e8ff">Example workspace  ·  $12.50 balance</text>
+<text x="39" y="161" fill="#929ec7">0 runs in the last 14 days (recent sample)</text>
+<text x="30" y="195" fill="#38466f">┌────────────────────────────────────────────────────────────────────────────────┐</text>
+<text x="30" y="212" fill="#38466f">│</text>
+<text x="57" y="212" fill="#8c99ff">1</text>
+<text x="75" y="212" fill="#e3e8ff">Find a tool</text>
+<text x="228" y="212" fill="#929ec7">Search, inspect inputs and get a quote</text>
+<text x="759" y="212" fill="#38466f">│</text>
+<text x="30" y="229" fill="#38466f">│</text>
+<text x="57" y="229" fill="#8c99ff">2</text>
+<text x="75" y="229" fill="#e3e8ff">Flows</text>
+<text x="228" y="229" fill="#929ec7">Plan with a model, compare or chain steps</text>
+<text x="759" y="229" fill="#38466f">│</text>
+<text x="30" y="246" fill="#38466f">│</text>
+<text x="57" y="246" fill="#8c99ff">3</text>
+<text x="75" y="246" fill="#e3e8ff">Social</text>
+<text x="228" y="246" fill="#929ec7">Read public social data at verified $0</text>
+<text x="759" y="246" fill="#38466f">│</text>
+<text x="30" y="263" fill="#38466f">│</text>
+<text x="57" y="263" fill="#8c99ff">4</text>
+<text x="75" y="263" fill="#e3e8ff">Studio</text>
+<text x="228" y="263" fill="#929ec7">Compare imagend, runs and receipts</text>
+<text x="759" y="263" fill="#38466f">│</text>
+<text x="30" y="280" fill="#38466f">│</text>
+<text x="57" y="280" fill="#8c99ff">6</text>
+<text x="75" y="280" fill="#e3e8ff">Session reviews</text>
+<text x="228" y="280" fill="#929ec7">Available from a session</text>
+<text x="759" y="280" fill="#38466f">│</text>
+<text x="30" y="297" fill="#38466f">└────────────────────────────────────────────────────────────────────────────────┘</text>
+<text x="30" y="433" fill="#929ec7">1–6 open · R refresh · H hide IDs · Esc back</text>
+</g>
+</svg>

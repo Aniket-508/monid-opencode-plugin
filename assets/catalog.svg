@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 852 449">
+<title>Monid catalog search in OpenCode with example results</title>
+<rect width="852" height="449" fill="#10162c"/>
+<rect x="12" y="12" width="828" height="17" fill="#070912"/>
+<rect x="12" y="29" width="18" height="17" fill="#070912"/>
+<rect x="30" y="29" width="738" height="17" fill="#0b0e1b"/>
+<rect x="768" y="29" width="72" height="17" fill="#070912"/>
+<rect x="12" y="46" width="18" height="17" fill="#070912"/>
+<rect x="30" y="46" width="738" height="17" fill="#0b0e1b"/>
+<rect x="768" y="46" width="72" height="17" fill="#070912"/>
+<rect x="12" y="63" width="18" height="17" fill="#070912"/>
+<rect x="30" y="63" width="738" height="17" fill="#0b0e1b"/>
+<rect x="768" y="63" width="72" height="17" fill="#070912"/>
+<rect x="12" y="80" width="18" height="17" fill="#070912"/>
+<rect x="30" y="80" width="738" height="17" fill="#0b0e1b"/>
+<rect x="768" y="80" width="72" height="17" fill="#070912"/>
+<rect x="12" y="97" width="18" height="17" fill="#070912"/>
+<rect x="30" y="97" width="738" height="17" fill="#0b0e1b"/>
+<rect x="768" y="97" width="72" height="17" fill="#070912"/>
+<rect x="12" y="114" width="144" height="17" fill="#070912"/>
+<rect x="156" y="114" width="540" height="17" fill="#1a2342"/>
+<rect x="696" y="114" width="144" height="17" fill="#070912"/>
+<rect x="12" y="131" width="144" height="17" fill="#070912"/>
+<rect x="156" y="131" width="540" height="17" fill="#1a2342"/>
+<rect x="696" y="131" width="144" height="17" fill="#070912"/>
+<rect x="12" y="148" width="144" height="17" fill="#070912"/>
+<rect x="156" y="148" width="540" height="17" fill="#1a2342"/>
+<rect x="696" y="148" width="144" height="17" fill="#070912"/>
+<rect x="12" y="165" width="144" height="17" fill="#070912"/>
+<rect x="156" y="165" width="540" height="17" fill="#1a2342"/>
+<rect x="696" y="165" width="144" height="17" fill="#070912"/>
+<rect x="12" y="182" width="144" height="17" fill="#070912"/>
+<rect x="156" y="182" width="540" height="17" fill="#1a2342"/>
+<rect x="696" y="182" width="144" height="17" fill="#070912"/>
+<rect x="12" y="199" width="144" height="17" fill="#070912"/>
+<rect x="156" y="199" width="9" height="17" fill="#1a2342"/>
+<rect x="165" y="199" width="522" height="17" fill="#8c99ff"/>
+<rect x="687" y="199" width="9" height="17" fill="#1a2342"/>
+<rect x="696" y="199" width="144" height="17" fill="#070912"/>
+<rect x="12" y="216" width="144" height="17" fill="#070912"/>
+<rect x="156" y="216" width="540" height="17" fill="#1a2342"/>
+<rect x="696" y="216" width="144" height="17" fill="#070912"/>
+<rect x="12" y="233" width="144" height="17" fill="#070912"/>
+<rect x="156" y="233" width="540" height="17" fill="#1a2342"/>
+<rect x="696" y="233" width="144" height="17" fill="#070912"/>
+<rect x="12" y="250" width="144" height="17" fill="#070912"/>
+<rect x="156" y="250" width="540" height="17" fill="#1a2342"/>
+<rect x="696" y="250" width="144" height="17" fill="#070912"/>
+<rect x="12" y="267" width="144" height="17" fill="#070912"/>
+<rect x="156" y="267" width="540" height="17" fill="#1a2342"/>
+<rect x="696" y="267" width="144" height="17" fill="#070912"/>
+<rect x="12" y="284" width="18" height="17" fill="#070912"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" xml:space="preserve">
+<text x="48" y="59" fill="#3a3f69">✦</text>
+<text x="66" y="59" fill="#3a3f69">MONID</text>
+<text x="48" y="76" fill="#5d6069">Tool</text>
+<text x="93" y="76" fill="#5d6069">workspace</text>
+<text x="48" y="93" fill="#3c4152">Find</text>
+<text x="93" y="93" fill="#3c4152">an</text>
+<text x="120" y="93" fill="#3c4152">endpoint</text>
+<text x="201" y="93" fill="#3c4152">and</text>
+<text x="237" y="93" fill="#3c4152">review</text>
+<text x="300" y="93" fill="#3c4152">its</text>
+<text x="336" y="93" fill="#3c4152">price</text>
+<text x="390" y="93" fill="#3c4152">before</text>
+<text x="453" y="93" fill="#3c4152">running.</text>
+<text x="39" y="144" fill="#5d6069">Example</text>
+<text x="111" y="144" fill="#5d6069">works</text>
+<text x="192" y="144" fill="#e3e8ff" font-weight="bold">Monid results for “web search”</text>
+<text x="633" y="144" fill="#929ec7">esc</text>
+<text x="39" y="161" fill="#3c4152">0</text>
+<text x="57" y="161" fill="#3c4152">runs</text>
+<text x="102" y="161" fill="#3c4152">in</text>
+<text x="129" y="161" fill="#3c4152">the</text>
+<text x="192" y="178" fill="#929ec7">Filter results</text>
+<text x="30" y="195" fill="#171d2e">┌─────────────</text>
+<text x="696" y="195" fill="#171d2e">───────┐</text>
+<text x="30" y="212" fill="#171d2e">│</text>
+<text x="57" y="212" fill="#3a3f69">1</text>
+<text x="75" y="212" fill="#5d6069">Find</text>
+<text x="120" y="212" fill="#5d6069">a</text>
+<text x="138" y="212" fill="#5d6069">to</text>
+<text x="192" y="212" fill="#10162c" font-weight="bold">Search again Find a different task or provider</text>
+<text x="759" y="212" fill="#171d2e">│</text>
+<text x="30" y="229" fill="#171d2e">│</text>
+<text x="57" y="229" fill="#3a3f69">2</text>
+<text x="75" y="229" fill="#5d6069">Flows</text>
+<text x="759" y="229" fill="#171d2e">│</text>
+<text x="30" y="246" fill="#171d2e">│</text>
+<text x="57" y="246" fill="#3a3f69">3</text>
+<text x="75" y="246" fill="#5d6069">Social</text>
+<text x="192" y="246" fill="#8c99ff" font-weight="bold">Endpoints</text>
+<text x="759" y="246" fill="#171d2e">│</text>
+<text x="30" y="263" fill="#171d2e">│</text>
+<text x="57" y="263" fill="#3a3f69">4</text>
+<text x="75" y="263" fill="#5d6069">Studio</text>
+<text x="192" y="263" fill="#e3e8ff">Example Search /search</text>
+<text x="390" y="263" fill="#929ec7"> $0.0</text>
+<text x="444" y="263" fill="#929ec7">Search public web pages.</text>
+<text x="759" y="263" fill="#171d2e">│</text>
+<text x="30" y="280" fill="#171d2e">│</text>
+<text x="57" y="280" fill="#3a3f69">5</text>
+<text x="75" y="280" fill="#5d6069">Activity</text>
+<text x="192" y="280" fill="#e3e8ff">Example Pages /extract</text>
+<text x="390" y="280" fill="#929ec7"> $0.00</text>
+<text x="453" y="280" fill="#929ec7">Read a public web page.</text>
+<text x="759" y="280" fill="#171d2e">│</text>
+<text x="30" y="297" fill="#38466f">│</text>
+<text x="57" y="297" fill="#8c99ff">6</text>
+<text x="75" y="297" fill="#e3e8ff">Session reviews</text>
+<text x="228" y="297" fill="#929ec7">Available from a session</text>
+<text x="759" y="297" fill="#38466f">│</text>
+<text x="30" y="314" fill="#38466f">└────────────────────────────────────────────────────────────────────────────────┘</text>
+<text x="30" y="433" fill="#929ec7">1–6 open · R refresh · H hide IDs · Esc back</text>
+</g>
+</svg>

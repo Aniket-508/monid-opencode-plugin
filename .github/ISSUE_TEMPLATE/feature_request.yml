@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement to Monid for OpenCode.
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task and where you get stuck today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should change?
+      description: Describe the expected behavior and any effect on approvals, charges, or data sharing.
+    validations:
+      required: true
