@@ -1,6 +1,6 @@
 {
   "name": "monid-opencode-plugin",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Monid catalog, spending controls, and workflows for OpenCode",
   "type": "module",
@@ -18,7 +18,17 @@
     "./tui": "./tui.tsx",
     "./gui-experimental": "./dist/gui-experimental.cjs"
   },
-  "files": ["server.ts", "rpc.ts", "tui.tsx", "dist/gui-experimental.cjs", "src", "themes", "assets", "OVERVIEW.md", "CHANGELOG.md"],
+  "files": [
+    "server.ts",
+    "rpc.ts",
+    "tui.tsx",
+    "dist/gui-experimental.cjs",
+    "src",
+    "themes",
+    "assets",
+    "OVERVIEW.md",
+    "CHANGELOG.md"
+  ],
   "scripts": {
     "build:gui": "vite build",
     "check:gui": "node scripts/check-gui.mjs",
