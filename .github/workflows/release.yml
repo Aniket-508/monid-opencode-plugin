@@ -23,6 +23,7 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts
       - run: npm run typecheck
+      - run: npm run check:gui
       - run: npm test
       # The private package is tagged for GitHub releases, not published to npm.
       - uses: changesets/action@v1

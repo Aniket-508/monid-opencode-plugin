@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/desktop-theme.json",
+  "name": "Monid",
+  "id": "monid",
+  "light": {
+    "palette": {
+      "neutral": "#f0f3fc",
+      "ink": "#171d42",
+      "primary": "#0016d7",
+      "success": "#168249",
+      "warning": "#a26312",
+      "error": "#c23550",
+      "info": "#2859cf"
+    }
+  },
+  "dark": {
+    "palette": {
+      "neutral": "#10162c",
+      "ink": "#e3e8ff",
+      "primary": "#8c99ff",
+      "success": "#80d69f",
+      "warning": "#f2b967",
+      "error": "#ff879d",
+      "info": "#89b2ff"
+    }
+  }
+}

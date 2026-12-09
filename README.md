@@ -1,14 +1,16 @@
 # Monid for OpenCode
 
-Search the [Monid catalog](https://monid.ai/tools), see what a call is expected to cost, and approve paid work without leaving OpenCode's terminal.
+Search the [Monid catalog](https://monid.ai/tools), see what a call is expected to cost, and approve paid work from OpenCode Desktop or the terminal.
 
-![Monid workspace in OpenCode with example data](assets/workspace.svg)
+<img src="assets/desktop-catalog.webp" width="500" alt="Monid catalog in OpenCode Desktop's dark theme with example prices">
+
+[More screenshots](#screenshots)
 
 [Overview](OVERVIEW.md) · [Changelog](CHANGELOG.md) · [Report an issue](https://github.com/Aniket-508/monid-opencode-plugin/issues/new/choose)
 
 ## Install
 
-Requires OpenCode **2.1.2** and the Monid CLI **0.2.0** on the machine running the OpenCode server. Add a workspace key from the [Monid dashboard](https://app.monid.ai/access/api-keys) on that machine; the TUI never asks for the key.
+Use OpenCode **2.5.0** for Desktop GUI support. The terminal workspace also works on **2.1.2**. Both use the Monid CLI **0.2.0** on the machine running the OpenCode server. Add a workspace key from the [Monid dashboard](https://app.monid.ai/access/api-keys) on that machine; the plugin never asks for the key.
 
 ```sh
 npm install -g @monid-ai/cli@0.2.0
@@ -21,9 +23,10 @@ Clone this repository, then run:
 
 ```sh
 npm ci
+npm run build:gui
 ```
 
-Add the checkout directory, not its entry file, to the server's `opencode.json(c)`:
+Add the checkout directory, not its entry file, to the server's `opencode.json(c)`. Use the global config for Desktop:
 
 ```jsonc
 {
@@ -35,15 +38,20 @@ Add the checkout directory, not its entry file, to the server's `opencode.json(c
 
 ### From a GitHub release
 
-On the server host, use `opencode plugin add 'github:Aniket-508/monid-opencode-plugin#vX.Y.Z'` with a tag from [GitHub Releases](https://github.com/Aniket-508/monid-opencode-plugin/releases). The package isn't published to npm.
+On the machine running OpenCode Desktop or the terminal's server, use `opencode plugin add 'github:Aniket-508/monid-opencode-plugin#vX.Y.Z'` with a tag from [GitHub Releases](https://github.com/Aniket-508/monid-opencode-plugin/releases). Desktop requires a release that includes its GUI bundle. The package isn't published to npm.
 
 ### Open Monid
 
-Open a new OpenCode UI (or reload a running server). Type `/monid` or choose **Open Monid workspace** from the command palette. `/monid-search` opens the catalog, optionally with a query. For remote sessions the plugin, Monid CLI, and credentials run on the remote server. Set `MONID_CLI_PATH` before starting the server if `monid` isn't on its `PATH`.
+- **Desktop:** Open a session and click **Monid** in its header. You can also use the side panel's **+** menu or run `/monid` from the composer command menu. `/monid-review` opens the current session's quotes and runs. If Monid is missing, check **Settings → Extensions → Plugins**. Desktop loads the GUI from its own background server; a remote session also needs the Monid server plugin and CLI on that remote machine.
+- **Terminal:** Type `/monid` or choose **Open Monid workspace** from the command palette. `/monid-search` opens the catalog, optionally with a query.
+
+If `monid` isn't on the server's `PATH`, set `MONID_CLI_PATH` to its absolute path before starting OpenCode.
 
 ### Monid theme
 
-Install [`monid.json`](themes/monid.json) on the machine running the terminal client. From a checkout:
+**Desktop:** In **Settings → Appearance → Theme**, select **Monid**. The panel also follows other Desktop themes.
+
+**Terminal:** Install [`monid.json`](themes/monid.json) on the machine running the terminal client. From a checkout:
 
 ```sh
 config_dir="${XDG_CONFIG_HOME:-$HOME/.config}/opencode"
@@ -52,6 +60,18 @@ cp themes/monid.json "$config_dir/themes/monid.json"
 ```
 
 Use **Open settings → Theme → Monid**, or merge `"theme": { "name": "monid", "mode": "system" }` into `cli.json`. Both light and dark are included. The plugin also works with other OpenCode themes.
+
+## Screenshots
+
+Captured in OpenCode Desktop and the terminal with an isolated example workspace. The displayed prices and balance are fixture data.
+
+| Quote review | Studio |
+| --- | --- |
+| <img src="assets/desktop-quote.webp" width="340" alt="Desktop showing a $0.004 quote with exact inputs and a separate approval button"> | <img src="assets/desktop-studio.webp" width="340" alt="Desktop Studio showing two image models and their per-call prices"> |
+
+**Terminal workspace**
+
+<img src="assets/terminal-workspace.webp" width="680" alt="OpenCode terminal showing the Monid balance and shortcuts for catalog, Flows, Social, Studio, Activity, and Reviews">
 
 ## Workspace
 
@@ -90,16 +110,20 @@ Use `/monid-review` from the originating session to open the agent's quote, plan
 
 ## Data and charges
 
-Quotes are estimates, not spending caps. Approved requests send the displayed inputs to Monid and its providers. A Flow sends values between providers only along bindings shown in the plan. Quotes, Flow boards, and receipts are saved on the server under `${XDG_DATA_HOME:-$HOME/.local/share}/opencode/monid`, unless `MONID_OPENCODE_DATA_DIR` specifies an absolute path. Session review links are stored by OpenCode. Press **H** on the Monid workspace to hide IDs in the interface. Result URLs are displayed as text; the plugin does not fetch them for previews.
+Quotes are estimates, not spending caps. Approved requests send the displayed inputs to Monid and its providers. A Flow sends values between providers only along bindings shown in the plan. Quotes, Flow boards, and receipts are saved on the server under `${XDG_DATA_HOME:-$HOME/.local/share}/opencode/monid`, unless `MONID_OPENCODE_DATA_DIR` specifies an absolute path. Session review links are stored by OpenCode. Use **Hide IDs** in Desktop or press **H** in the TUI before recording. Desktop can open result links in your browser; it does not fetch provider media automatically.
 
 ## Development
 
 ```sh
 npm ci
+npm run build:gui
 npm run typecheck
+npm run check:gui
 npm test
 ```
 
+Commit the rebuilt `dist/gui-experimental.cjs` when the Desktop UI changes. OpenCode does not run package install scripts, so GitHub releases ship the prebuilt bundle.
+
 Add a [changeset](.changeset/README.md) for user-facing changes. The release workflow uses Changesets to open a version PR, then creates the GitHub tag and release after that PR merges. To enable version PRs on a GitHub fork, allow GitHub Actions to create pull requests under **Settings → Actions → General**.
 
-[MIT](LICENSE). Independent integration, not affiliated with Monid or OpenCode. The theme uses Monid blue from [Monid for Paseo](https://github.com/Aniket-508/monid-paseo-plugin) and OpenCode 2.1.2 theme tokens.
+[MIT](LICENSE). Independent integration, not affiliated with Monid or OpenCode. The themes use Monid blue from [Monid for Paseo](https://github.com/Aniket-508/monid-paseo-plugin).
